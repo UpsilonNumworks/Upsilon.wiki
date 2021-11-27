@@ -6,6 +6,7 @@ You may notice that the Upsilon code is written in a certain way:
  - Variables are prefixed with `m_`, `k_` or `s_` depending on whether they belong to a class, are constant, or static
  - Variables are written in camel case
  - The opening braces are on the line of the declaration (ex: `if (true) {`)
+ - There is a space between the keyword `if` and the open parenthesis
  - An indentation level corresponds to two spaces
  - The files end with a line break
  - Etc...
