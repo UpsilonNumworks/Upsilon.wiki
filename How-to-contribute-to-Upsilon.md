@@ -16,6 +16,12 @@ So when you are writing code for Upsilon you MUST respect this conventions.
 
 ***
 
+### Do all translations
+
+It is not the job of the reviewers to do it.
+
+***
+
 ### Keep things clear and simple
 
 Please use explicit variables names, even if it's more long. Before submitting your changes, you should make sure that there is no trash code that you have used for experimental purposes.
